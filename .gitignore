@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Advent of Code puzzle inputs
+input.txt
+
+# Advent of Code puzzle inputs
+task.txt
+
+# Environment variables and credentials
+.env
